@@ -36,7 +36,7 @@ if (args.Length != 0)
     return;
 }
 
-Console.WriteLine("Course registration | SE101 | Capacity: 2 | Candidates 1-20; 8, 9, and 17 ineligible");
+Console.WriteLine("Course registration | SE101 | Capacity: 6 | Candidates 1-20; 8, 9, and 17 ineligible");
 Console.WriteLine("Commands: enroll ID | drop ID | status | prerequisite ID true/false | help | exit");
 while (true)
 {
