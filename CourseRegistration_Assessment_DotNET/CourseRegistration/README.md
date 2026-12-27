@@ -78,16 +78,6 @@ Final status: 3 available seats, enrolled 3, 4, and 5, empty queue. Candidate 4 
 - docs/Test-Evidence.md: actual environment evidence, execution commands, manual checks and fields to complete.
 - docs/Technical-Review.md: suggested technical review preparation (not required to submit).
 
-## Submission checklist
-
-- [ ] Confirm there is no required starter project or alternate framework.
-- [ ] Obtain and assess against Course-Registration-Rubric-Score.md if supplied.
-- [ ] Review and understand the source and assumptions personally; modify if appropriate.
-- [ ] Successfully restore, build, run all automated tests and inspect demo.
-- [ ] Complete AI-use record with actual human decisions and verification evidence.
-- [ ] Complete Test-Evidence.md with real results and relevant TRX output.
-- [ ] Submit source, tests, design, AI-use record, README and limitations together; exclude bin/obj, secrets and unrelated infrastructure.
-
 ## Scope
 
 One immutable offering per service instance. Only enrollment, waitlisting and drop/promotion are implemented. The trusted prerequisite update is a demo/test seam to reproduce eligibility changes, not a learner-facing feature. No lifetime ban on re-enrollment after a drop; a new request follows normal admission rules.
