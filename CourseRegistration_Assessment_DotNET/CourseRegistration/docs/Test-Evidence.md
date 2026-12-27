@@ -3,8 +3,8 @@
 ## Verified environment findings
 
 - The workspace is configured for .NET 10 and builds successfully in Visual Studio/.NET SDK tooling.
-- 25 fact methods and 17 InlineData cases across 4 theory methods are present: 42 xUnit test cases, including four concurrency tests.
-- The complete test run passed: 42 passed, 0 failed, 0 skipped.
+- `RegistrationTests` and `AdditionalRegistrationTests` provide 78 xUnit test cases covering normal, invalid, boundary, promotion, snapshot and concurrency behavior.
+- The complete test run passed: 78 passed, 0 failed, 0 skipped.
 
 ## Reproduce runtime evidence
 
@@ -29,7 +29,7 @@ dotnet test CourseRegistration.sln -c Release --no-build --filter "FullyQualifie
 | Date / operating system / SDK | Visual Studio 2026; .NET 10.0.14 test host |
 | Restore | Completed as part of build/test validation |
 | Build | Passed |
-| Test discovery / passed / failed / skipped | 42 / 42 / 0 / 0 |
+| Test discovery / passed / failed / skipped | 78 / 78 / 0 / 0 |
 | Concurrency subset | Included in the complete run; all passed |
 | Demo | Passed; final state is enrolled 3, 4, 5 with 3 available seats and an empty queue |
 | TRX file / command output | CLI demo output verified; generate TRX with the command above when archiving evidence |
