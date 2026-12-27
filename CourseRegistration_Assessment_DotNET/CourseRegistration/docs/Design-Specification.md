@@ -139,7 +139,7 @@ A second HashSet for waitlist membership could reduce membership check cost but 
 
 ## 9. Testing and acceptance traceability
 
-The xUnit suite in `tests/CourseRegistration.Tests/RegistrationTests.cs` covers admission, capacity, duplicate requests, FIFO promotion, prerequisite failures for candidates 8/9/17, invalid operations, snapshots and concurrent operations. The current verified run contains 42 passing tests.
+The xUnit suite in `tests/CourseRegistration.Tests/RegistrationTests.cs` and `AdditionalRegistrationTests.cs` covers admission, capacity, duplicate requests, prerequisite failures for candidates 8/9/17, invalid configuration and operations, FIFO promotion, snapshots, result contracts and concurrent operations. The current verified run contains 78 passing tests.
 
 | PDF acceptance criterion | Implementation | Representative automated tests |
 |---|---|---|
